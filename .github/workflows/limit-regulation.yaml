@@ -180,7 +180,7 @@ jobs:
           path: yaml-yugipedia
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version-file: yaml-yugi-limit-regulation/.python-version
           cache: pip
           cache-dependency-path: yaml-yugi-limit-regulation/src/requirements.txt
       - run: pip install -r yaml-yugi-limit-regulation/src/requirements.txt
