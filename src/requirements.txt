@@ -14,5 +14,5 @@ ruamel-yaml-clib==0.2.15
     # via ruamel-yaml
 wcwidth==0.9.6
     # via wikitextparser
-wikitextparser==3.0.0
+wikitextparser==3.0.1
     # via -r requirements.in
